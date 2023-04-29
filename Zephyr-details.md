@@ -1,9 +1,7 @@
 Test Script Tab
 
 
-Created by [mark.gamble](https://racingpost.atlassian.net/wiki/people/60537599311e270068e1097d?ref=confluence&src=profilecard)
-Last updated: [Jul 21, 22](https://racingpost.atlassian.net/wiki/pages/diffpagesbyversion.action?pageId=3268575253&selectedPageVersions=2&selectedPageVersions=3)1 min read
-15 people viewed
+
 Test Script
 When Test script tab is selected the default view is Type: Step-by-Step, we DO NOT use this Type so you must select BDD - Gherkin from the Type Drop Down
 
